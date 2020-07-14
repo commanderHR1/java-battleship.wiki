@@ -5,4 +5,7 @@ If you encounter _any_ issues with this, please feel free to log them on the [Is
 
 I have also included some basic Javadoc documentation within the source code and `doc` folder. I aim to maintain this and work on it in the future.
 
+For learning how to get this game runnning, see the [Download and Running](https://github.com/commanderHR1/java-battleship/wiki/Download-and-Running) page.
+
 For learning how to play this version of battleship, see the [Game Tutorial](https://github.com/commanderHR1/java-battleship/wiki/Game-Tutorial) page.
+
